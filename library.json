@@ -692,6 +692,22 @@
             "endTime": "328"
         },
         {
+            "title": "Blackfish",
+            "director": "Gabriela Cowperthwaite",
+            "year": "2013",
+            "duration": "1h 23m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/9f/a9/c4/9fa9c493-bfdc-dc26-1942-5732c9ddc90c/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTYxOTA5NTUyNV5BMl5BanBnXkFtZTcwMTY5ODE3OQ@@._V1_.jpg",
+            "description": "A documentary following the controversial captivity of killer whales, and its dangers for both humans and whales.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Documentary"
+            ],
+            "id": "blackfish.mp4",
+            "endTime": "155"
+        },
+        {
             "title": "Black Narcissus",
             "director": "Michael Powell, Emeric Pressburger",
             "year": "1947",
@@ -1380,6 +1396,39 @@
             "id": "darkman.mkv",
             "trailer_id": "darkman.mp4",
             "endTime": "355"
+        },
+        {
+            "title": "Damn Yankees",
+            "director": "George Abbott, Stanley Donen",
+            "year": "1958",
+            "duration": "1h 51m",
+            "image_url": "https://m.media-amazon.com/images/M/MV5BMTRlZDM4OGItYjQxMC00MzI4LWEwMGEtM2I1NzhkMmRjNDI0XkEyXkFqcGc@._V1_.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BOGU3MmY5NjMtNjlmZC00YjUxLTliYWYtNjRkM2ZjZTc3NDAxXkEyXkFqcGc@._V1_.jpg",
+            "description": "A frustrated fan of the hopeless Washington Senators makes a pact with the Devil to help the baseball team win the league pennant.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Musical",
+                "Comedy"
+            ],
+            "id": "damn-yankees.mp4",
+            "endTime": "99999"
+        },
+        {
+            "title": "De Palma",
+            "director": "Noah Baumbach, Jake Paltrow",
+            "year": "2015",
+            "duration": "1h 50m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video18/v4/32/fc/7b/32fc7b81-a723-6044-d79b-605f73891670/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BODdiN2M4MTktYjg5Yi00MDQ3LWI3ZGMtNWNmYmM0OWYzMWIzXkEyXkFqcGc@._V1_.jpg",
+            "description": "About writer and director Brian De Palma.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Documentary"
+            ],
+            "id": "de-palma.mp4",
+            "endTime": "128"
         },
         {
             "title": "Deliverance",
@@ -3262,6 +3311,23 @@
             ],
             "id": "kramer-vs-kramer.mkv",
             "endTime": "120"
+        },
+        {
+            "title": "Kung Fu Hustle",
+            "director": "Stephen Chow",
+            "year": "2004",
+            "duration": "1h 39m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/26/a3/ff/26a3ff3a-47da-b77a-9e96-f5f766f9f10c/KUNG_FU_HUSTLE_2004_TH_MLF-WW-artwork.jpg/1400x2100CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYzE2ZDJjNDQtMDJjYy00NzQ3LTllM2MtNDE5ZjQwNzk5MjQ1XkEyXkFqcGc@._V1_.jpg",
+            "description": "In Shanghai, China in the 1940s, a wannabe gangster aspires to join the notorious \"Axe Gang\" while residents of a housing complex exhibit extraordinary powers in defending their turf.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Action",
+                "Comedy"
+            ],
+            "id": "kung-fu-hustle.mp4",
+            "endTime": "264"
         },
         {
             "title": "La Haine",
@@ -5650,6 +5716,22 @@
             "endTime": "387"
         },
         {
+            "title": "Six by Sondheim",
+            "director": "James Lapine",
+            "year": "2013",
+            "duration": "1h 26m",
+            "image_url": "https://m.media-amazon.com/images/M/MV5BMmRmMTdmOGYtMzE2ZC00YzA3LWFhYTEtNmNmNmFkYWIwNzI3XkEyXkFqcGc@._V1_.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjA2NDUxNzgwOF5BMl5BanBnXkFtZTgwNzg0MTc3MDE@._V1_.jpg",
+            "description": "An intimate and candid look at the life and art of the legendary composer-lyricist.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Documentary"
+            ],
+            "id": "six-by-sondheim.mp4",
+            "endTime": "172"
+        },
+        {
             "title": "Sixteen Candles",
             "director": "John Hughes",
             "year": "1984",
@@ -5751,6 +5833,38 @@
             ],
             "id": "snow-white.mkv",
             "endTime": "17"
+        },
+        {
+            "title": "The Social Network",
+            "director": "David Fincher",
+            "year": "2010",
+            "duration": "2 hours",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video32/v4/3f/3a/b3/3f3ab304-c172-caf9-c165-222432b84305/mzm.yfpjwnuc.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTg5NjMyMjg4OV5BMl5BanBnXkFtZTcwODE0MDg3Mw@@._V1_.jpg",
+            "description": "As Harvard student Mark Zuckerberg creates the social networking site that would become known as Facebook, he is sued by the twins who claimed he stole their idea and by the co-founder who was later squeezed out of the business.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Drama"
+            ],
+            "id": "the-social-network.mkv",
+            "endTime": "291"
+        },
+        {
+            "title": "The Social Reckoning",
+            "director": "Aaron Sorkin",
+            "year": "2026",
+            "duration": "1h 51m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/85/0d/54850d35-8ab4-0a37-c1e5-4ecd919492f1/DP_10683010_SOCIALRECKONINGTHE_2000x3000_HENoTextKeyArt.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjViY2RkOWUtOWNiOC00YjE4LTg4MjktYTI5ZDZlMmFkY2YzXkEyXkFqcGc@._V1_.jpg",
+            "description": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Drama"
+            ],
+            "id": "the-social-reckoning.mkv",
+            "endTime": "387"
         },
         {
             "title": "Sorcerer",
