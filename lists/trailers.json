@@ -20,6 +20,11 @@
         "2001-a-space-odyssey.mkv"
     ],
     [
+        "Ace in the Hole",
+        "1951",
+        "ace-in-the-hole.mkv"
+    ],
+    [
         "The Adventures Of Ichabod And Mr. Toad",
         "1949",
         "the-adventures-of-ichabod-and-mr-toad.mkv"
@@ -68,6 +73,11 @@
         "Annie Get Your Gun",
         "1950",
         "annie-get-your-gun.mkv"
+    ],
+    [
+        "The Apartment",
+        "1960",
+        "the-apartment.mkv"
     ],
     [
         "Apocalypse Now",
@@ -193,6 +203,11 @@
         "BlackBerry",
         "2023",
         "blackberry.mkv"
+    ],
+    [
+        "Blackfish",
+        "2013",
+        "blackfish.mkv"
     ],
     [
         "Black Narcissus",
@@ -390,6 +405,16 @@
         "darkman.mkv"
     ],
     [
+        "Damn Yankees",
+        "1958",
+        "damn-yankees.mkv"
+    ],
+    [
+        "De Palma",
+        "2015",
+        "de-palma.mkv"
+    ],
+    [
         "Deliverance",
         "1972",
         "deliverance.mkv"
@@ -438,6 +463,11 @@
         "Dogfight",
         "1991",
         "dogfight.mkv"
+    ],
+    [
+        "Double Indemnity",
+        "1944",
+        "double-indemnity.mkv"
     ],
     [
         "Dr. Strangelove",
@@ -573,6 +603,11 @@
         "The Good, the Bad and the Ugly",
         "1966",
         "the-good-the-bad-and-the-ugly.mkv"
+    ],
+    [
+        "Fjord",
+        "2026",
+        "fjord.mkv"
     ],
     [
         "The Fly",
@@ -928,6 +963,16 @@
         "Kramer vs. Kramer",
         "1979",
         "kramer-vs-kramer.mkv"
+    ],
+    [
+        "Kung Fu Hustle",
+        "2004",
+        "kung-fu-hustle.mkv"
+    ],
+    [
+        "La Bola Negra",
+        "2026",
+        "la-bola-negra.mkv"
     ],
     [
         "La Haine",
@@ -1555,6 +1600,11 @@
         "rumble-fish.mkv"
     ],
     [
+        "Sabrina",
+        "1954",
+        "sabrina.mkv"
+    ],
+    [
         "Salesman",
         "1969",
         "salesman.mkv"
@@ -1620,6 +1670,11 @@
         "sinners.mkv"
     ],
     [
+        "Six by Sondheim",
+        "2013",
+        "six-by-sondheim.mkv"
+    ],
+    [
         "Sixteen Candles",
         "1984",
         "sixteen-candles.mkv"
@@ -1648,6 +1703,21 @@
         "Snow White and the Seven Dwarfs",
         "1937",
         "snow-white-and-the-seven-dwarfs.mkv"
+    ],
+    [
+        "The Social Network",
+        "2010",
+        "the-social-network.mkv"
+    ],
+    [
+        "The Social Reckoning",
+        "2026",
+        "the-social-reckoning.mkv"
+    ],
+    [
+        "Some Like It Hot",
+        "1959",
+        "some-like-it-hot.mkv"
     ],
     [
         "Sorcerer",
@@ -1983,6 +2053,16 @@
         "West Side Story",
         "2021",
         "west-side-story.mkv"
+    ],
+    [
+        "Whalefall",
+        "2026",
+        "whalefall.mkv"
+    ],
+    [
+        "White Christmas",
+        "1954",
+        "white-christmas.mkv"
     ],
     [
         "The Wiz",
