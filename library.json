@@ -72,6 +72,23 @@
             "roadshow": "true"
         },
         {
+            "title": "Ace in the Hole",
+            "director": "Billy Wilder",
+            "year": "1951",
+            "duration": "1h 51m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6b/7d/eb/6b7deb8e-cb04-11d7-3ec4-f74f228a9b8d/pr_source.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://static.tcm.com/movie-images/613826_3x2.jpg",
+            "description": "Hoping to rekindle his dormant career, former journalist Chuck Tatum, now working for a local newspaper, exploits a story about trading post owner Leo Minosa who's trapped in a cave, but rescue efforts soon blossom into a media circus.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Noir",
+                "Thriller"
+            ],
+            "id": "ace-in-the-hole.mp4",
+            "endTime": "28"
+        },
+        {
             "title": "The Adventures Of Ichabod And Mr. Toad",
             "director": "James Algar, Clyde Geronimi, Jack Kinney",
             "year": "1949",
@@ -245,6 +262,23 @@
             "id": "annie-get-your-gun.mp4",
             "trailer_id": "annie-get-your-gun.mp4",
             "endTime": "8"
+        },
+        {
+            "title": "The Apartment",
+            "director": "Billy Wilder",
+            "year": "1960",
+            "duration": "2h 5m",
+            "image_url": "https://m.media-amazon.com/images/M/MV5BMTM1OTc4MzgzNl5BMl5BanBnXkFtZTcwNTE2NjgyMw@@._V1_.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNjM3ZWY4NTAtOGY0My00YjQ5LThhNDAtM2ZlNzk1NmU5MTkwXkEyXkFqcGc@._V1_.jpg",
+            "description": "A Manhattan insurance clerk tries to rise in his company by letting its executives use his apartment for trysts, but office politics and his own romantic hopes complicate matters.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Comedy",
+                "Romance"
+            ],
+            "id": "the-apartment.mkv",
+            "endTime": "99999"
         },
         {
             "title": "Apocalypse Now",
@@ -1603,6 +1637,23 @@
             ],
             "id": "dogfight.mp4",
             "endTime": "164"
+        },
+        {
+            "title": "Double Indemnity",
+            "director": "Billy Wilder",
+            "year": "1944",
+            "duration": "1h 47m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video/3b/85/33/mzi.lgsmdjrg.jpg/800x1200CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYWNlODNhZjAtNTA3Zi00ZTY0LThkMTUtZWM2NWM2YWViNjRiXkEyXkFqcGc@._V1_.jpg",
+            "description": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Noir",
+                "Crime"
+            ],
+            "id": "double-indemnity.mkv",
+            "endTime": "99999"
         },
         {
             "title": "Dr. Strangelove",
@@ -3328,6 +3379,23 @@
             ],
             "id": "kung-fu-hustle.mp4",
             "endTime": "264"
+        },
+        {
+            "title": "La Bola Negra",
+            "director": "Javier Ambrossi, Javier Calvo",
+            "year": "2026",
+            "duration": "2h 39m",
+            "image_url": "https://resizing.flixster.com/wHzqNn2gDxpXa5kwn9VssaFelQ8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzczNmI2OGE2LTUyOWEtNDc1Yy1hYzg0LTNkNmIyOWJmMWIzYy5qcGc=",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BOGU1NjVkYmQtZjY4MS00MDI0LThjZTctODljYWEzYWIxOTFkXkEyXkFqcGc@._V1_.jpg",
+            "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Drama"
+            ],
+            "id": "la-bola-negra.mkv",
+            "subtitle_id": "la-bola-negra.vtt",
+            "endTime": "357"
         },
         {
             "title": "La Haine",
@@ -5495,6 +5563,23 @@
             "endTime": "290"
         },
         {
+            "title": "Sabrina",
+            "director": "Billy Wilder",
+            "year": "1954",
+            "duration": "1h 53m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video71/v4/38/2b/f0/382bf066-ec91-2e22-6a39-cd23cfb86813/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjI0NzM2NjcyN15BMl5BanBnXkFtZTcwODY4MzA3NA@@._V1_.jpg",
+            "description": "After her return from school in Paris, a playboy finally takes notice of his family's chauffeur's daughter, who's long had a crush on him, but he questions his more serious brother's motives when he warns against getting involved with her.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Romance",
+                "Comedy"
+            ],
+            "id": "sabrina.mkv",
+            "endTime": "99999"
+        },
+        {
             "title": "Salesman",
             "director": "Albert Maysles, David Maysles, Charlotte Zwerin",
             "year": "1969",
@@ -5865,6 +5950,23 @@
             ],
             "id": "the-social-reckoning.mkv",
             "endTime": "387"
+        },
+        {
+            "title": "Some Like It Hot",
+            "director": "Billy Wilder",
+            "year": "1959",
+            "duration": "2h 1m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/3a/98/aa/3a98aa26-dfd7-78e0-779f-9ee405965c0a/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNzMxM2I5ODYtNDlmZi00YzNmLWE5NjEtNDk4MTNjYzAxNzZkXkEyXkFqcGc@._V1_.jpg",
+            "description": "After two male musicians witness a mob hit, they flee the state in an all-female band disguised as women, but further complications set in.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Comedy",
+                "Musical"
+            ],
+            "id": "some-like-it-hot.mkv",
+            "endTime": "36"
         },
         {
             "title": "Sorcerer",
@@ -7024,6 +7126,40 @@
             ],
             "id": "west-side-story.mkv",
             "endTime": "542"
+        },
+        {
+            "title": "Whalefall",
+            "director": "Brian Duffield",
+            "year": "2026",
+            "duration": "1h 45m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYmFlM2E4MjUtYjUwNi00ZTllLWEzNWMtNWI1MDA0MWE1ODQ5XkEyXkFqcGc@._V1_.jpg",
+            "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Adventure",
+                "Thriller"
+            ],
+            "id": "whalefall.mkv",
+            "endTime": "425"
+        },
+        {
+            "title": "White Christmas",
+            "director": "Michael Curtiz",
+            "year": "1954",
+            "duration": "2 hours",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2b/41/5b/2b415b1b-e584-6961-7e74-dc8cd4956b88/WhiteChristmas_2019Update_EN_2000x3000.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYTMyNmEyNTgtODUwNC00ZTVlLWE5MTktMTIwMDNlYTBlZDQ1XkEyXkFqcGc@._V1_.jpg",
+            "description": "A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Family",
+                "Musical"
+            ],
+            "id": "white-christmas.mp4",
+            "endTime": "99999"
         },
         {
             "title": "The Wiz",
