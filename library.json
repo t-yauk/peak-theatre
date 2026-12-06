@@ -1156,6 +1156,22 @@
             "endTime": "10"
         },
         {
+            "title": "A Charlie Brown Christmas",
+            "director": "Bill Melendez",
+            "year": "1965",
+            "duration": "25 minutes",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/h4Fzaul0CbDejwd3v8flSQ/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjQzMjcyMTE0OF5BMl5BanBnXkFtZTgwNjExMTQzNDM@._V1_.jpg",
+            "description": "Depressed at the commercialism he sees around him, Charlie Brown tries to find a deeper meaning to Christmas.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/charlie-brown-christmas.mkv",
+            "endTime": "38"
+        },
+        {
             "title": "Che: Part One",
             "director": "Steven Soderbergh",
             "year": "2008",
@@ -1188,6 +1204,54 @@
             "id": "che-2.mkv",
             "subtitle_id": "che-2.vtt",
             "endTime": "482"
+        },
+        {
+            "title": "A Christmas Carol",
+            "director": "Clive Donner",
+            "year": "1984",
+            "duration": "1h 40m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/9b/3e/6e/9b3e6e38-e425-9dc1-9d24-d3e65e7a0ab2/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BOTljN2RhYjItNWZiMi00NDcxLTlmZWMtMDEzODZjNTMxMDMyXkEyXkFqcGc@._V1_.jpg",
+            "description": "A bitter old miser who rationalizes his uncaring nature learns real compassion when three spirits visit him on Christmas Eve.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/christmas-carol-1.mp4",
+            "endTime": "117"
+        },
+        {
+            "title": "A Christmas Carol",
+            "director": "Robert Zemeckis",
+            "year": "2009",
+            "duration": "1h 36m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/f0/89/ab/f089abd1-33fd-ee77-fbdb-099e6b960f91/DIS_CHRISTMAS_CAROL_A_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K1FHK000000L4.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTgwOTU3NDYwMl5BMl5BanBnXkFtZTcwMTcxODg4Mg@@._V1_.jpg",
+            "description": "Ebenezer Scrooge, a miserly old moneylender, is visited by three Christmas spirits on Christmas Eve. Scrooge embarks on a journey of self-redemption to mend his miserly ways",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/christmas-carol-2.mp4",
+            "endTime": "326"
+        },
+        {
+            "title": "National Lampoon's Christmas Vacation",
+            "director": "Jeremiah S. Chechik",
+            "year": "1989",
+            "duration": "1h 37m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/3e/8c/a5/3e8ca58e-6012-a6c1-6319-1e9c975e9dd9/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMDg2NDRkMjktYWVjMS00MTJjLTgxMTctNzM2ZWE2ODY2NmY0XkEyXkFqcGc@._V1_.jpg",
+            "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/christmas-vacation.mkv",
+            "endTime": "185"
         },
         {
             "title": "Cinderella",
@@ -1773,6 +1837,22 @@
             ],
             "id": "edward-scissorhands.mkv",
             "endTime": "309"
+        },
+        {
+            "title": "Elf",
+            "director": "Jon Favreau",
+            "year": "2003",
+            "duration": "1h 37m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTk4MDM0MDM3N15BMl5BanBnXkFtZTgwMzIzMzU2MzE@._V1_.jpg",
+            "description": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/elf.mkv",
+            "endTime": "331"
         },
         {
             "title": "Ella McCay",
@@ -2492,6 +2572,54 @@
             "endTime": "320"
         },
         {
+            "title": "The Holiday",
+            "director": "Nancy Meyers",
+            "year": "2006",
+            "duration": "2h 16m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjFmY2M3MmMtZDUwNy00Y2UyLTg0MzUtYjI5MGU2OTFiM2Y5XkEyXkFqcGc@._V1_.jpg",
+            "description": "Amanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/the-holiday.mkv",
+            "endTime": "331"
+        },
+        {
+            "title": "Home Alone",
+            "director": "Chris Columbus",
+            "year": "1990",
+            "duration": "1h 43m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BZjc2NGZhMTUtZjk1MS00NDZkLWE0ODItY2U2YmQ3MDE4YzU5XkEyXkFqcGc@._V1_.jpg",
+            "description": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/home-alone-1.mkv",
+            "endTime": "224"
+        },
+        {
+            "title": "Home Alone 2: Lost in New York",
+            "director": "Chris Columbus",
+            "year": "1992",
+            "duration": "2 hours",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMmZmMjcxM2YtOTdjZS00Y2Q4LTgyNTAtMjcyNTA4NGU3NjgxXkEyXkFqcGc@._V1_.jpg",
+            "description": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/home-alone-2.mkv",
+            "endTime": "250"
+        },
+        {
             "title": "Hoppers",
             "director": "Daniel Chong",
             "year": "2025",
@@ -2542,6 +2670,38 @@
             ],
             "id": "hot-dog.mp4",
             "endTime": "214"
+        },
+        {
+            "title": "How the Grinch Stole Christmas!",
+            "director": "Chuck Jones, Ben Washam",
+            "year": "1966",
+            "duration": "26 minutes",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/a5/02/0b/a5020b19-e35a-5c0f-31bc-348f409b6eca/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNTgxZjMwOTYtNDk1MS00MmJiLTljMjYtMzc5NDAzZDM3ZTkzXkEyXkFqcGc@._V1_.jpg",
+            "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/grinch-1.mp4",
+            "endTime": "30"
+        },
+        {
+            "title": "How the Grinch Stole Christmas!",
+            "director": "Ron Howard",
+            "year": "2000",
+            "duration": "1h 45m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTY2MzM3NzM2Nl5BMl5BanBnXkFtZTgwMjI0NjQzNDM@._V1_.jpg",
+            "description": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/grinch-2.mkv",
+            "endTime": "420"
         },
         {
             "title": "The Hunger Games",
@@ -3585,6 +3745,22 @@
             "endTime": "261"
         },
         {
+            "title": "Love Actually",
+            "director": "Richard Curtis",
+            "year": "2003",
+            "duration": "2h 15m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/11/6e/d6/116ed6a3-a25d-faa9-3860-29321b5a94c6/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNjMxOTMzOGMtYjlhMi00NDI5LWE1NzYtMjg2NmQ4ZjU5NDZhXkEyXkFqcGc@._V1_.jpg",
+            "description": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/love-actually.mkv",
+            "endTime": "282"
+        },
+        {
             "title": "Mad Max",
             "director": "George Miller",
             "year": "1979",
@@ -3894,6 +4070,22 @@
             "endTime": "93"
         },
         {
+            "title": "Meet Me in St. Louis",
+            "director": "Vincente Minnelli",
+            "year": "1944",
+            "duration": "1h 53m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/3f/87/68/3f87684a-98c1-605d-8dd7-b6185f346e5e/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTQwMzQ2Njk4NV5BMl5BanBnXkFtZTcwNzM0NDQyNw@@._V1_.jpg",
+            "description": "Young love and childish fears highlight a year in the life of a turn-of-the-century family in St. Louis, and their pending move to New York.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/meet-me-st-louis.mp4",
+            "endTime": "99999"
+        },
+        {
             "title": "Megalopolis",
             "director": "Francis Ford Coppola",
             "year": "2024",
@@ -4045,6 +4237,22 @@
             ],
             "id": "mickey-17.mkv",
             "endTime": "478"
+        },
+        {
+            "title": "Mickey's Christmas Carol",
+            "director": "Burny Mattinson, Gerard Baldwin",
+            "year": "1983",
+            "duration": "26 minutes",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/de/b8/57/deb85763-f001-cb13-0faa-5d5d9f1bbe52/DIS_MICKEYS_CHRISTMAS_CAROL_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_1T4TCX0000014E.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNmE2ODdmMGItM2Y5ZC00OGFhLWFjNjEtMjNhYjlmMzlkMGZiXkEyXkFqcGc@._V1_.jpg",
+            "description": "The classic Disney animated characters play the roles in this animated retelling of the Charles Dickens masterpiece.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/mickey-christmas-carol.mp4",
+            "endTime": "99999"
         },
         {
             "title": "A Mighty Wind",
@@ -5187,6 +5395,22 @@
             "endTime": "323"
         },
         {
+            "title": "The Polar Express",
+            "director": "Robert Zemeckis",
+            "year": "2004",
+            "duration": "1h 40m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/90/86/d3/9086d38c-44b4-8229-aa78-e045c8435e2a/pr_source.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMTY3NjYzMzA0Nl5BMl5BanBnXkFtZTcwNzMzNjgyMw@@._V1_.jpg",
+            "description": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/the-polar-express.mkv",
+            "endTime": "512"
+        },
+        {
             "title": "The Prestige",
             "director": "Christopher Nolan",
             "year": "2006",
@@ -5546,6 +5770,22 @@
             "endTime": "38"
         },
         {
+            "title": "Rudolph the Red-Nosed Reindeer",
+            "director": "Larry Roemer",
+            "year": "1964",
+            "duration": "47 minutes",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BOTdiYzBhZTgtYTJlMy00MmRjLTkwMDctZDJhNWNjMjg3NWNhXkEyXkFqcGc@._V1_.jpg",
+            "description": "A young reindeer Rudolph lives at the North Pole. His father is one of Santa's reindeer and it is expected that Rudolph will eventually be one too. However, he has a feature which is a setback and causes him to be ostracized: his red nose.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/rudolph.mp4",
+            "endTime": "76"
+        },
+        {
             "title": "Rumble Fish",
             "director": "Francis Ford Coppola",
             "year": "1983",
@@ -5595,6 +5835,22 @@
             ],
             "id": "salesman.mp4",
             "endTime": "43"
+        },
+        {
+            "title": "Santa Claus Is Comin' to Town",
+            "director": "Jules Bass, Arthur Rankin Jr.",
+            "year": "1970",
+            "duration": "48 minutes",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/79/4f/7b/794f7b2a-5c02-da69-ba04-ad01adb70b2d/15B59_MLNA.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNGYxZTViODgtZDUzZC00ZmU4LWE4MDYtYjJiMTI2YjQzODU2XkEyXkFqcGc@._V1_.jpg",
+            "description": "A young reindeer Rudolph lives at the North Pole. His father is one of Santa's reindeer and it is expected that Rudolph will eventually be one too. However, he has a feature which is a setback and causes him to be ostracized: his red nose.",
+            "featured": "false",
+            "theatre_optimized": "false",
+            "genre": [
+                "Christmas"
+            ],
+            "id": "christmas/santas-comin.mp4",
+            "endTime": "85"
         },
         {
             "title": "Saving Private Ryan",
@@ -7158,7 +7414,7 @@
                 "Family",
                 "Musical"
             ],
-            "id": "white-christmas.mp4",
+            "id": "christmas/white-christmas.mp4",
             "endTime": "99999"
         },
         {
