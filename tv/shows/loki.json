@@ -1,0 +1,104 @@
+{
+    "title": "Loki",
+    "logo": "6yb7XUr6l7ctCwf8OJ9NN5brQ53.webp",
+    "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of \"Avengers: Endgame\".",
+    "image_url": "loki-2023-series-3840x2160-12514.jpg",
+    "episodes": [
+        {
+            "title": "Glorious Purpose",
+            "season": "1",
+            "episode_number": "1",
+            "ep_id": "tv/loki/0101.mp4",
+            "description": "Loki, the God of Mischief, finds himself out of time and in an unusual place and forced - against his godly disposition - to cooperate with others.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNDYwN2U0MWQtMzc0NC00NTNhLWE5ZjQtY2EwYzJmZmUwYmYwXkEyXkFqcGc@._V1_QL75_UY281_CR84,0,500,281_.jpg"
+        },
+        {
+            "title": "The Variant",
+            "season": "1",
+            "episode_number": "2",
+            "ep_id": "tv/loki/0102.mp4",
+            "description": "Mobius puts Loki to work, but not everyone at TVA is thrilled about the God of Mischief's presence.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNGRlYmUyOWQtZWIwYS00ODYwLTg0MzktZjQ5NDU0MDM2MDk2XkEyXkFqcGc@._V1_QL75_UY281_CR86,0,500,281_.jpg"
+        },
+        {
+            "title": "Lamentis",
+            "season": "1",
+            "episode_number": "3",
+            "ep_id": "tv/loki/0103.mp4",
+            "description": "Loki finds out The Variant's plan, but he has his own that will forever alter both their destinies.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BYjc4YzQxMTEtOGJkNC00NmQ0LTg5ZWMtZTZhOGQ0YTEzNDRlXkEyXkFqcGc@._V1_QL75_UY281_CR89,0,500,281_.jpg"
+        },
+        {
+            "title": "The Nexus Event",
+            "season": "1",
+            "episode_number": "4",
+            "ep_id": "tv/loki/0104.mp4",
+            "description": "Frayed nerves and paranoia infiltrate the TVA as Mobius and Hunter B-15 search for Loki and Sylvie.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNDM5NjQxYTEtZWI1NC00M2YzLWIzZWMtN2M0MWIwNWI2ZWExXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg"
+        },
+        {
+            "title": "Journey Into Mystery",
+            "season": "1",
+            "episode_number": "5",
+            "ep_id": "tv/loki/0105.mp4",
+            "description": "Loki tries to escape The Void, a desolate purgatory where he meets variant versions of himself.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNDc3Y2QxYWUtMzVlYi00YzczLWI4MzgtNWQwZjExNmJmN2VlXkEyXkFqcGc@._V1_QL75_UY281_CR88,0,500,281_.jpg"
+        },
+        {
+            "title": "For All Time. Always.",
+            "season": "1",
+            "episode_number": "6",
+            "ep_id": "tv/loki/0106.mp4",
+            "description": "The clock is ticking in the season finale which finds Loki and Sylvie on a date with destiny.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTY2Y2VjZjAtZjJkOC00NDhhLWFhZDYtYjgxYWM5YWYxMTdiXkEyXkFqcGc@._V1_QL75_UY281_CR86,0,500,281_.jpg"
+        },
+        {
+            "title": "Ouroboros",
+            "season": "2",
+            "episode_number": "1",
+            "ep_id": "tv/loki/0201.mp4",
+            "description": "Loki finds himself lost to time and torn, quite literally, between past, present and future.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNTBkZDRiMTgtY2I4Yi00NzRkLTg5ZmItNzEzZDBjYTBlNDBkXkEyXkFqcGc@._V1_QL75_UY281_CR61,0,500,281_.jpg"
+        },
+        {
+            "title": "Breaking Brad",
+            "season": "2",
+            "episode_number": "2",
+            "ep_id": "tv/loki/0202.mp4",
+            "description": "With the TVA on the verge of a temporal meltdown, Loki and Mobius will stop at nothing to find Sylvie.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNzI0ZGEzMGYtMzhiMy00YzM2LWI1ZDEtY2M1NjFjMzJmMTg1XkEyXkFqcGc@._V1_QL75_UY281_CR60,0,500,281_.jpg"
+        },
+        {
+            "title": "1893",
+            "season": "2",
+            "episode_number": "3",
+            "ep_id": "tv/loki/0203.mp4",
+            "description": "Loki and Mobius go on the hunt for everyone's favorite cartoon clock as they try to save the TVA.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BNmRmN2VjYjYtZjVmMS00NjJhLWE5NTQtZWUwNjRiOTY5MzMzXkEyXkFqcGc@._V1_QL75_UY281_CR60,0,500,281_.jpg"
+        },
+        {
+            "title": "Heart of the TVA",
+            "season": "2",
+            "episode_number": "4",
+            "ep_id": "tv/loki/0204.mp4",
+            "description": "The TVA's Loom nears catastrophic failure, but Loki, Mobius and Sylvie have a He Who Remains variant.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BYmE3NWQ5NjEtYjVlNS00NTNjLWIyOTgtNjU4OWI1ZDU2NGRjXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg"
+        },
+        {
+            "title": "Science/Fiction",
+            "season": "2",
+            "episode_number": "5",
+            "ep_id": "tv/loki/0205.mp4",
+            "description": "Loki traverses dying timelines in an attempt to find his friends, but Reality is not what it seems.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BODAyZDM1YzktMjk0Mi00NTIwLWI0ZDEtMzUzZWNlMDU1NGExXkEyXkFqcGc@._V1_QL75_UY281_CR60,0,500,281_.jpg"
+        },
+        {
+            "title": "Glorious Purpose",
+            "season": "2",
+            "episode_number": "6",
+            "ep_id": "tv/loki/0206.mp4",
+            "description": "Loki learns the true nature of 'glorious purpose' as he rectifies the past.",
+            "thumbnail": "https://m.media-amazon.com/images/M/MV5BZDZkMzFhN2EtYTIzYy00NjNmLWFmODAtZjljMmM3ZDJlOTU0XkEyXkFqcGc@._V1_QL75_UY281_CR60,0,500,281_.jpg"
+        }
+    ]
+}
