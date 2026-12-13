@@ -390,6 +390,23 @@
             "endTime": "548"
         },
         {
+            "title": "Avengers Endgame: Encore",
+            "director": "Anthony Russo, Joe Russo",
+            "year": "2019",
+            "duration": "3h 5m",
+            "image_url": "https://raw.githubusercontent.com/t-yauk/peak-theatre/main/media/movie-elements/r81vx0vwnjlh1.jpeg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNmM1YmExM2QtODE3Ny00ODFmLTlmZGMtNjBhNTQ2YjQ1ODVmXkEyXkFqcGc@._V1_.jpg",
+            "description": "The epic finale to the Infinity Saga gets an Encore.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "id": "avengers-4.mp4",
+            "endTime": "922"
+        },
+        {
             "title": "Badlands",
             "director": "Terrence Malick",
             "year": "1973",
@@ -1686,6 +1703,23 @@
             "endTime": "355"
         },
         {
+            "title": "Doctor Strange in the Multiverse of Madness",
+            "director": "Sam Raimi",
+            "year": "2022",
+            "duration": "2h 6m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/a2/3e/1d/a23e1da9-4aec-edac-e610-e7eb8229d6bb/DoctorStrangeMultiverseOfMadness_LineLook_Apple_Cover-Art_LSR_2000x3000_EN.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BNGZjN2RjYTgtNmJjYy00MjM0LWFlY2QtMDA2YzBmZmU5NDc4XkEyXkFqcGc@._V1_.jpg",
+            "description": "Doctor Strange teams up with a mysterious teenage girl who can travel across multiverses, to battle other-universe versions of himself which threaten to wipe out the multiverse. They seek help from the Scarlet Witch, Wong and others.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Sci-Fi",
+                "Adventure"
+            ],
+            "id": "doctor-strange-2.mkv",
+            "endTime": "597"
+        },
+        {
             "title": "Dogfight",
             "director": "Nancy Savoca",
             "year": "1991",
@@ -2092,6 +2126,23 @@
             ],
             "id": "fablemans.mkv",
             "endTime": "414"
+        },
+        {
+            "title": "The Fantastic Four: First Steps",
+            "director": "Matt Shakman",
+            "year": "2025",
+            "duration": "1h 55m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d7/36/81/d736811f-fbe7-285c-c02a-1d746fdb523b/DIS_FANTASTIC_FOUR_FIRST_STEPS_ITUNES_ARTWORK_WW_ARTWORK_EN_2000x3000_508B2600000BMW.lsr/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYjNjNWM0NDYtNjIxOC00NGEzLWJkZTUtZDc2ZDEwNTY1ZGI4XkEyXkFqcGc@._V1_.jpg",
+            "description": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Action",
+                "Sci-Fi"
+            ],
+            "id": "fantastic-four.mkv",
+            "endTime": "720"
         },
         {
             "title": "Fargo",
