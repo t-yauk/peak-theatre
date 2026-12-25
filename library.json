@@ -2454,6 +2454,23 @@
             "endTime": "13"
         },
         {
+            "title": "Gone with the Wind",
+            "director": "Victor Fleming",
+            "year": "1939",
+            "duration": "3h 58m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/92/18/4f/92184ffc-731d-7bec-7552-e9c2796656b9/GoneWithTheWind_4K_V_KA_TT_2000x3000_EN.png/2000x3000CA.TVA23C01.png",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BYjYzNGNmYTMtOWY1Ny00YTRiLWIwZDQtMmNkYTAyNGI1ZDg2XkEyXkFqcGc@._V1_.jpg",
+            "description": "A sheltered and manipulative Southern belle and a roguish profiteer face off in a turbulent romance as the society around them crumbles with the end of slavery and is rebuilt during the Civil War and Reconstruction periods.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Romance",
+                "War"
+            ],
+            "id": "gone-with-the-wind.mp4",
+            "endTime": "261"
+        },
+        {
             "title": "GoodFellas",
             "director": "Martin Scorsese",
             "year": "1990",
@@ -4955,6 +4972,22 @@
             "id": "nouvelle-vague.mkv",
             "trailer_id": "nouvelle-vague.mp4",
             "endTime": "195"
+        },
+        {
+            "title": "Obsession",
+            "director": "Curry Barker",
+            "year": "2026",
+            "duration": "1h 49m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/26/db/16/26db1681-d180-1d95-cb5d-7c6f3199e8fe/OBSESSION_PVOD_LSR_2000x3000_Poster.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BOTNiZGQyYjktNDYxOS00ZGU1LTg3NDMtOTE4ZTFiODBlODYyXkEyXkFqcGc@._V1_.jpg",
+            "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Horror"
+            ],
+            "id": "obsession.mkv",
+            "endTime": "182"
         },
         {
             "title": "The Odyssey",
@@ -7467,6 +7500,23 @@
             ],
             "id": "christmas/white-christmas.mp4",
             "endTime": "99999"
+        },
+        {
+            "title": "The Wizard of Oz",
+            "director": "Victor Fleming, George Cukor",
+            "year": "1939",
+            "duration": "1h 42m",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/10/78/f0/1078f0e6-9214-79c7-9a09-c75a6cdd7cdf/WizardOfOz_V_DD_KA_TT_TMPLT_2000x3000_300dpi_EN.jpg/2000x3000CA.TVA23C01.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BZWUwYzQ3NjktMTA4MC00NzkyLWExYWUtZGE4OTRhNjNmYmQwXkEyXkFqcGc@._V1_.jpg",
+            "description": "Young Dorothy Gale and her dog Toto are swept away by a tornado from their Kansas farm to the magical Land of Oz and embark on a quest with three new friends to see the Wizard, who can return her to her home and fulfill the others' wishes.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Family",
+                "Musical"
+            ],
+            "id": "wizard-of-oz.mkv",
+            "endTime": "30"
         },
         {
             "title": "The Wiz",
