@@ -1,0 +1,471 @@
+{
+    "title": "Samurai Jack",
+    "logo": "samurai-jack.png",
+    "image_url": "Samurai-Jack-Battle-Through-Time_02-25-20.webp",
+    "episodes": [
+        {
+            "title": "The Trilogy",
+            "season": "1",
+            "episode_number": "1",
+            "ep_id": "tv/samurai-jack/0101.mp4",
+            "description": "When Aku is reborn to set forth his reign of terror, the Emperor's son is sent off to learn the ways of the samurai. That boy becomes a man and attempts to slay Aku with a mighty sword, but Aku banishes him to the future.\n\nThe Samurai lands in the future and is named Jack. He is enlisted by a race of dogs to destroy Aku.\n\nJack gets weapons and beats back Aku's army of beetles saving the canine race.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/uZjIAhMMB9qktNLOeC7WYYmDRLa.jpg"
+        },
+        {
+            "title": "IV",
+            "season": "1",
+            "episode_number": "2",
+            "ep_id": "tv/samurai-jack/0102.mp4",
+            "description": "Jack helps free the Woolies from the tyrannical Chritchellites.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/qqNHa9ZMzk8ML1Cit3yqkQYub5W.jpg"
+        },
+        {
+            "title": "VII",
+            "season": "1",
+            "episode_number": "3",
+            "ep_id": "tv/samurai-jack/0103.mp4",
+            "description": "Jack must get past three blind archers to reach an all-powerful wishing well.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/uC5xj0cGSMlqcxcEsTVhw7uX22d.jpg"
+        },
+        {
+            "title": "V",
+            "season": "1",
+            "episode_number": "4",
+            "ep_id": "tv/samurai-jack/0104.mp4",
+            "description": "When Jack mistakenly destroys a group of scientists' chance to escape Aku, he and the scientists join forces to try and fix the problem, hopefully returning Jack home as well.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/vPCyFC4k5UEyTfMWZQYKIIrr6qj.jpg"
+        },
+        {
+            "title": "IX",
+            "season": "1",
+            "episode_number": "5",
+            "ep_id": "tv/samurai-jack/0105.mp4",
+            "description": "Jack has an underwater adventure with a jelly-whale and sea monkeys while hunting foran ancient time portal.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/z8GUsOmd5BIud4Xf3MfTXimqQzs.jpg"
+        },
+        {
+            "title": "X",
+            "season": "1",
+            "episode_number": "6",
+            "ep_id": "tv/samurai-jack/0106.mp4",
+            "description": "Jack goes through a cave full of challenges only to find an old warrior longing to reach Valhalla.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/tBFIzSM9JXBhrdT2S9gVTWAxJRN.jpg"
+        },
+        {
+            "title": "VIII",
+            "season": "1",
+            "episode_number": "7",
+            "ep_id": "tv/samurai-jack/0107.mp4",
+            "description": "Jack meets up with Mad Jack and must battle his darker self.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/w6979WDvNH3izeYQpfCHRxSFSz.jpg"
+        },
+        {
+            "title": "XI",
+            "season": "1",
+            "episode_number": "8",
+            "ep_id": "tv/samurai-jack/0108.mp4",
+            "description": "When Jack and a Scotsman meet on a never-ending bridge, they end up shackled together and on the run from bounty hunters.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/a5MeNkIVOQDEskJcPpal4rilUZR.jpg"
+        },
+        {
+            "title": "VI",
+            "season": "1",
+            "episode_number": "9",
+            "ep_id": "tv/samurai-jack/0109.mp4",
+            "description": "Jack and a mysterious woman go on a quest in an attempt to resolve their personal goals.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/4ZfFFL4WqJt1H4VUhojWCpYqk92.jpg"
+        },
+        {
+            "title": "XII",
+            "season": "1",
+            "episode_number": "10",
+            "ep_id": "tv/samurai-jack/0110.mp4",
+            "description": "Jack hooks up with some Chicago gangsters to try and get close to Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/qHj1cKTup5kLSHoaMXpOgbGsWPr.jpg"
+        },
+        {
+            "title": "XIII",
+            "season": "1",
+            "episode_number": "11",
+            "ep_id": "tv/samurai-jack/0111.mp4",
+            "description": "Aku tells fairy tales to the children to try and win them over to his side instead of Jack's.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/3Ep5bA06QjoaQ6oVuc7XUfGJKpH.jpg"
+        },
+        {
+            "title": "XIV",
+            "season": "2",
+            "episode_number": "1",
+            "ep_id": "tv/samurai-jack/0201.mp4",
+            "description": "Jack comes upon a monkey-man and agrees to train his tribe in the ways of defending themselves if the monkey-man teaches him how to \"jump good\".",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/6FEPfwi0f3uIV4O3u6LhY0FN1m0.jpg"
+        },
+        {
+            "title": "XV",
+            "season": "2",
+            "episode_number": "2",
+            "ep_id": "tv/samurai-jack/0202.mp4",
+            "description": "Three short stories: Jack vs. the Worm: Jack confronts a two-headed riddling serpent who will grant him his wish if he can answer their questions;  The Metal-Eaters: Jack confronts a family that feed on metal and eat Jack's sword; Jack, the Gargoyle and the Fairy: Jack tries to rescue a wish-granting fairy from a gargoyle so that she may grant his wish to return home.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/k45rE5BUHtFRhtYfk0FfmlVUfa5.jpg"
+        },
+        {
+            "title": "XVI",
+            "season": "2",
+            "episode_number": "3",
+            "ep_id": "tv/samurai-jack/0203.mp4",
+            "description": "Jack is kidnapped and placed in a chain gang of warriors chosen to battle in front of a coliseum audience against the Dome of Doom's Champions.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/riOZd6kINUlJgMxHRstKRe42QjX.jpg"
+        },
+        {
+            "title": "XVII",
+            "season": "2",
+            "episode_number": "4",
+            "ep_id": "tv/samurai-jack/0204.mp4",
+            "description": "The Scotsman needs Jack's help to save his kidnapped wife. But this woman is hardly the distressed damsel the Scotsman makes her out to be.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/y70wL4K8Q46ADkGt50tyBm4qqYA.jpg"
+        },
+        {
+            "title": "XVIII",
+            "season": "2",
+            "episode_number": "5",
+            "ep_id": "tv/samurai-jack/0205.mp4",
+            "description": "Jack goes from destroyed village to another looking for those responsible, only to find the destruction was commissioned by Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/m3R3uZfVEWccdlFLLUdpdCb0xN8.jpg"
+        },
+        {
+            "title": "XIX",
+            "season": "2",
+            "episode_number": "6",
+            "ep_id": "tv/samurai-jack/0206.mp4",
+            "description": "Jack comes upon ruins of a village and realizes it is his home. He then reflects on the past when he was a young boy.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/7yawiyoiOmvYivzye36PDlouJIf.jpg"
+        },
+        {
+            "title": "XX",
+            "season": "2",
+            "episode_number": "7",
+            "ep_id": "tv/samurai-jack/0207.mp4",
+            "description": "Jack travels vertically up a mountain with three monks to witness the magic of the mountain only to have the power of the mountain save his very life.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/fNDHBEh5sWsaOiQul6mvy9fS41o.jpg"
+        },
+        {
+            "title": "XXI",
+            "season": "2",
+            "episode_number": "8",
+            "ep_id": "tv/samurai-jack/0208.mp4",
+            "description": "When a flatulent dragon begins stinking out an entire village. Jack slays the beast and ventures inside it to cure to source of its bellyache.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/ilsncrXHUQGxoBSOn6vEYTwsr0u.jpg"
+        },
+        {
+            "title": "XXII",
+            "season": "2",
+            "episode_number": "9",
+            "ep_id": "tv/samurai-jack/0209.mp4",
+            "description": "Aku hires the best hunters in the galaxy to track down the most elusive of prey - Samurai Jack.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/oOG1l7CQKf6Nh1YVoQ2CzklHTgs.jpg"
+        },
+        {
+            "title": "XXIII",
+            "season": "2",
+            "episode_number": "10",
+            "ep_id": "tv/samurai-jack/0210.mp4",
+            "description": "Aku sends out Demongo, the soul collector, to destroy Jack. Now Jack must fight all the mighty warrior souls that Demongo has collected.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/6vC3Zn2Hm0pskVcNg2fQjvVqEID.jpg"
+        },
+        {
+            "title": "XXIV",
+            "season": "2",
+            "episode_number": "11",
+            "ep_id": "tv/samurai-jack/0211.mp4",
+            "description": "When Jack has his sword and clothing stolen, he must give chase to a white rabbit who took them while trying to maintain his modesty.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/aTVxhLMlbJCJoTo3jw1lQGXqS5V.jpg"
+        },
+        {
+            "title": "XXV",
+            "season": "2",
+            "episode_number": "12",
+            "ep_id": "tv/samurai-jack/0212.mp4",
+            "description": "Jack comes upon a battle where a mere 300 men are fighting a vast, unending army of robots and their evil robotic leader.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/vbqA4x1TTvGdgH5GVwIeFLYyU6p.jpg"
+        },
+        {
+            "title": "XXVI",
+            "season": "2",
+            "episode_number": "13",
+            "ep_id": "tv/samurai-jack/0213.mp4",
+            "description": "When a band of bikes mow over Jack's sandals, he goes on a hunt for the perfect footwear.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/xNmI7b0cRsM6cSipBaAdilAh1yh.jpg"
+        },
+        {
+            "title": "XXVII",
+            "season": "3",
+            "episode_number": "1",
+            "ep_id": "tv/samurai-jack/0301.mp4",
+            "description": "Jack is turned into a chicken by a cranky wizard. While he tries to fix this, he gets caught by a \"handler\" and becomes a prize-winning Creature Combat fighter.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/zE56lSQwwFbP8Ws4zFP8RjUWkL1.jpg"
+        },
+        {
+            "title": "XXX",
+            "season": "3",
+            "episode_number": "2",
+            "ep_id": "tv/samurai-jack/0302.mp4",
+            "description": "Aku leads Jack to a graveyard where the dead begin to rise. An evil spirit takes over Jack's sword, leading Jack to defend himself against his own weapon. When Aku gets hold of the sword, Jack fears he's finally met his end.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/4iJDLumXinFkNMdHy6SWEzljkyN.jpg"
+        },
+        {
+            "title": "XXVIII",
+            "season": "3",
+            "episode_number": "3",
+            "ep_id": "tv/samurai-jack/0303.mp4",
+            "description": "When a man's daughter is kidnapped by Aku's Children, Jack must infiltrate a rave to stop the musical brainwashing.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/wKxjVTdTX44ExAztYtI11hfHXmC.jpg"
+        },
+        {
+            "title": "XXIX",
+            "season": "3",
+            "episode_number": "4",
+            "ep_id": "tv/samurai-jack/0304.mp4",
+            "description": "Jack boards a train to his next destination only to be attacked by a couple of arguing bounty hunters.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/osLAKcZqRnauMojvvAT3rMC7C91.jpg"
+        },
+        {
+            "title": "XXXI",
+            "season": "3",
+            "episode_number": "5",
+            "ep_id": "tv/samurai-jack/0305.mp4",
+            "description": "Jack must read hieroglyphics, solve riddles and assemble a sacred scarab to call upon Ra for help in fighting evil ancient Egyptian shadow warriors.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/upZJH9oU2ZeV8VuD1Gmi2u3MhIa.jpg"
+        },
+        {
+            "title": "XXXII",
+            "season": "3",
+            "episode_number": "6",
+            "ep_id": "tv/samurai-jack/0306.mp4",
+            "description": "Jack must travel along a water creature, a mountain creature and a flying creature to get to a portal to return home. But once he reaches the portal, it is guarded by an undefeatable warrior who tells him that this portal is not for him.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/ja8itYQfPP5Re5j9D1aLqoR4SD6.jpg"
+        },
+        {
+            "title": "XXXIII",
+            "season": "3",
+            "episode_number": "7",
+            "ep_id": "tv/samurai-jack/0307.mp4",
+            "description": "An over-friendly creature begins following Jack, messing up Jack's every move along his quest.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/nKuXOwhCHDi24FtpSlCD1XhYZUj.jpg"
+        },
+        {
+            "title": "XXXIV",
+            "season": "3",
+            "episode_number": "8",
+            "ep_id": "tv/samurai-jack/0308.mp4",
+            "description": "Jack and a Swamp Wizard travel to the four corners of the earth, collecting pieces that are meant to get Jack home. But when Aku reveals himself to be the Swamp Wizard, Jack must battle these pieces which are now being puppeteered by Aku's evil hands.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/7vTvFnsUYFIWd3VjBJ85CC7uudv.jpg"
+        },
+        {
+            "title": "XXXV",
+            "season": "3",
+            "episode_number": "9",
+            "ep_id": "tv/samurai-jack/0309.mp4",
+            "description": "When Jack enters a spooky, old mansion and gets locked inside, he catches sight of a figure and sets after it to find out what is going on. As Jack is led further and further in, he discovers that the house and its inhabitants have an evil plan that involves\u2026him.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/9QxY96lKhl7cUayDrvDLQ1WtSBh.jpg"
+        },
+        {
+            "title": "XXXVI",
+            "season": "3",
+            "episode_number": "10",
+            "ep_id": "tv/samurai-jack/0310.mp4",
+            "description": "Jack falls into a hidden temple sanctuary to find monks trained like him in the style of the Ancient Master. The Ancient Master's Son then tells Jack of a portal to send him home, but in order to use it, his new friends must be sacrificed.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/vSyIbrYFxgkzX1bmEEJRBPs9Xfb.jpg"
+        },
+        {
+            "title": "XXXIX",
+            "season": "3",
+            "episode_number": "11",
+            "ep_id": "tv/samurai-jack/0311.mp4",
+            "description": "Jack is directed to a deathtrap-filled labyrinth which holds a diamond that can restore him to his time. Unfortunately a master thief also enters the labyrinth going for the item.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/hLw9olhLQwyCzYUOmnTWxgUUs0x.jpg"
+        },
+        {
+            "title": "XL",
+            "season": "4",
+            "episode_number": "1",
+            "ep_id": "tv/samurai-jack/0401.mp4",
+            "description": "Aku sends a Ninja to destroy Jack who is busily helping a port town in distress.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/oDAGUIAWJTG9AmwkTwIUEgql882.jpg"
+        },
+        {
+            "title": "XLI - Robo/Mondo - Bot",
+            "season": "4",
+            "episode_number": "2",
+            "ep_id": "tv/samurai-jack/0402.mp4",
+            "description": "Jack enters a village to discover that he is their Chosen One meant to embody the Robo-Samurai and destroy the Mondo-bot that has come to destroy them.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/cZaZaa3haeBSite8WimnKP6DSwe.jpg"
+        },
+        {
+            "title": "XLII",
+            "season": "4",
+            "episode_number": "3",
+            "ep_id": "tv/samurai-jack/0403.mp4",
+            "description": "Jack is approached by a cool Samurai-punk who wants to battle with Jack in order to prove that he is the best.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/xafctgj0FHWZHLWS0IpGSVwv3Xr.jpg"
+        },
+        {
+            "title": "Birth of Evil",
+            "season": "4",
+            "episode_number": "4",
+            "ep_id": "tv/samurai-jack/0404.mp4",
+            "description": "When ancient gods try to destroy a powerful evil, they send one piece of the beast hurtling through space. This piece lands on earth, spreading its evil through the land. When it encroaches on an Emperor's empire, he takes it upon himself to destroy the evil, but ends up unleashing the evil that is Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/hp6LPNWOZz7a468MdQVFx4oV9s8.jpg"
+        },
+        {
+            "title": "Scotsman Saves Jack",
+            "season": "4",
+            "episode_number": "5",
+            "ep_id": "tv/samurai-jack/0405.mp4",
+            "description": "Jack has lost all memory of who he is and it's up to the Scotsman to put the pieces of the puzzle together to save the samurai.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/dJCSQ3wyhlaaD27pkWiLGOqv29H.jpg"
+        },
+        {
+            "title": "XLIII",
+            "season": "4",
+            "episode_number": "6",
+            "ep_id": "tv/samurai-jack/0406.mp4",
+            "description": "When Aku catches a cold and sneezes on Jack, Jack becomes infected with Aku\u2019s badness which begins to take over his entire body.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/xXr02MCUEMv9EplyLAitrKBgdEn.jpg"
+        },
+        {
+            "title": "XLIV",
+            "season": "4",
+            "episode_number": "7",
+            "ep_id": "tv/samurai-jack/0407.mp4",
+            "description": "When Aku raises the bounty on Jack, the best bounty hunters in the world gather to capture him.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/cq02g1kqAcTBLJer9OjabvEF7jt.jpg"
+        },
+        {
+            "title": "XLVII",
+            "season": "4",
+            "episode_number": "8",
+            "ep_id": "tv/samurai-jack/0408.mp4",
+            "description": "Jack helps save a Prince and Princess whose ship has been shot down to Earth by Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/haIJTgVTT9Ax2bXIDRvuzNZdyB2.jpg"
+        },
+        {
+            "title": "XLVIII",
+            "season": "4",
+            "episode_number": "9",
+            "ep_id": "tv/samurai-jack/0409.mp4",
+            "description": "Tired of all the bounty hunters and robots failing, Aku fights Jack, mano y mano.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/kem1LaBU9U8nszkNMGFc0nDLgt9.jpg"
+        },
+        {
+            "title": "XLIX",
+            "season": "4",
+            "episode_number": "10",
+            "ep_id": "tv/samurai-jack/0410.mp4",
+            "description": "As Jack goes through fall, winter, spring and summer, he must battle the perils that each season brings.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/cK7Jm3ARNO9h4IjO08dcK7BQi6m.jpg"
+        },
+        {
+            "title": "L",
+            "season": "4",
+            "episode_number": "11",
+            "ep_id": "tv/samurai-jack/0411.mp4",
+            "description": "Aku forces an old, ace robot assassin out of retirement to eliminate the ultimate mark - Jack.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/gElv352RYY3kjc2rbjg7xnJtATh.jpg"
+        },
+        {
+            "title": "LI",
+            "season": "4",
+            "episode_number": "12",
+            "ep_id": "tv/samurai-jack/0412.mp4",
+            "description": "Young Jack is brought to Africa for part of his training, but when his tribe is abducted, he must learn how to use their unique sword-like weapon \u2013 and fast!",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/rADNtvqxlpx1ixT6EVn8IRGwXrL.jpg"
+        },
+        {
+            "title": "LII",
+            "season": "4",
+            "episode_number": "13",
+            "ep_id": "tv/samurai-jack/0413.mp4",
+            "description": "Jack finds a baby and the two travel together as Jack tries to return the boy to his mother.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/5HjTPjLjGRBTrw6RPQ5YcTgdRze.jpg"
+        },
+        {
+            "title": "XCII",
+            "season": "5",
+            "episode_number": "1",
+            "ep_id": "tv/samurai-jack/0501.mp4",
+            "description": "It's been 50 years since we last saw Samurai Jack and time has not been kind to him. Aku has destroyed every time portal and Jack has stopped aging, a side effect of time travel. It seems he is cursed to just roam the land for all eternity. His past haunts him as well as a cult of assasins dedicated to killing him for Aku's glory.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/kIfiskbwCGMkj2tcUsvg5c3Yu0d.jpg"
+        },
+        {
+            "title": "XCIII",
+            "season": "5",
+            "episode_number": "2",
+            "ep_id": "tv/samurai-jack/0502.mp4",
+            "description": "Jack's will to survive is pushed to its absolute limits after a deadly, unseen foe launches a relentless surprise attack.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/7U9NjmJkXBQQPub7ECBS6YhTZup.jpg"
+        },
+        {
+            "title": "XCIV",
+            "season": "5",
+            "episode_number": "3",
+            "ep_id": "tv/samurai-jack/0503.mp4",
+            "description": "Samurai Jack is gravely injured, but still decides to face one of the deadliest foes he's ever faced, Assassins from the Cult of Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/6T3ZFtrY6RzOSvnwKIyjubJndX0.jpg"
+        },
+        {
+            "title": "XCV",
+            "season": "5",
+            "episode_number": "4",
+            "ep_id": "tv/samurai-jack/0504.mp4",
+            "description": "Samurai Jack partners with a deadly assassin in order to escape a gargantuan creature that has swallowed them whole.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/fUJ8un49qvcF5dVRHdxMk8UvCu4.jpg"
+        },
+        {
+            "title": "XCVI",
+            "season": "5",
+            "episode_number": "5",
+            "ep_id": "tv/samurai-jack/0505.mp4",
+            "description": "Samurai Jack fights to save a group of enslaved people from being harvested as the power source for a monstrous Mega-Robot.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/b9iGy9JSssZ9OTveHeIktHhPjON.jpg"
+        },
+        {
+            "title": "XCVII",
+            "season": "5",
+            "episode_number": "6",
+            "ep_id": "tv/samurai-jack/0506.mp4",
+            "description": "Ashi's search for Samurai Jack helps her to see his effect on the world after encountering numerous people and places where he has changed things for the better",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/sieS7O1mHnvbMO9cuK6yebkK8Im.jpg"
+        },
+        {
+            "title": "XCVIII",
+            "season": "5",
+            "episode_number": "7",
+            "ep_id": "tv/samurai-jack/0507.mp4",
+            "description": "Jack and Ashi overcome a series of dangerous physical and spiritual tests in order to recover Jack's sword.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/zWqt2FgBPiTIoJbbqa9rq9cz9R.jpg"
+        },
+        {
+            "title": "XCIX",
+            "season": "5",
+            "episode_number": "8",
+            "ep_id": "tv/samurai-jack/0508.mp4",
+            "description": "The burgeoning relationship between Jack and Ashi takes a turn after they are hunted by one of the galaxy's deadliest creatures.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/t6MY5CuEulAb6PNHD2tKNnNY57U.jpg"
+        },
+        {
+            "title": "C",
+            "season": "5",
+            "episode_number": "9",
+            "ep_id": "tv/samurai-jack/0509.mp4",
+            "description": "Samurai Jack's worst fear is realized when he faces off against Aku; the demon makes a shocking discovery about Ashi that puts her in grave danger.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/kPM0juQSpZNSjwVfwnTVhcwrM9H.jpg"
+        },
+        {
+            "title": "CI",
+            "season": "5",
+            "episode_number": "10",
+            "ep_id": "tv/samurai-jack/0510.mp4",
+            "description": "The fate of the entire universe hangs in the balance as Samurai Jack faces Aku.",
+            "thumbnail": "https://image.tmdb.org/t/p/w500/tF4gUe312a5GfSaTlEW7P7rS3eJ.jpg"
+        }
+    ]
+}
