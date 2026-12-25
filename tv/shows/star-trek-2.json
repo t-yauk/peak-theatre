@@ -7,24 +7,16 @@
         {
             "title": "Encounter at Farpoint",
             "season": "1",
-            "episode_number": "1",
-            "ep_id": "tv/star-trek-next-generation/0101.mkv",
+            "episode_number": "1 & 2",
+            "ep_id": "tv/star-trek-next-generation/0101.mp4",
             "description": "Stardate: 41153.7. The new commander of the recently built U.S.S. Enterprise (NCC1701-D), Captain Jean-Luc Picard  takes the crew on their first mission to discover the secret of Farpoint Station. During their journey, they encounter an omnipotent being known as Q. Q accuses humanity of barbarism, and places humanity on trial. Jean-Luc must prove otherwise or the human race will be annihilated.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/y5UXwnxTTSW8vPmIBwP0BffodQA.jpg"
-        },
-        {
-            "title": "The Naked Now",
-            "season": "1",
-            "episode_number": "2",
-            "ep_id": "tv/star-trek-next-generation/0102.mkv",
-            "description": "Stardate: 41209.2. The crew of the Enterprise are infected with a virus contracted by the away team while they were investigating  the mysterious deaths of the entire crew of the Starship Tsilkovsky.",
-            "thumbnail": "https://image.tmdb.org/t/p/w500/mhDWO4T9GvrWKY95ZdyJX4oMd3g.jpg"
         },
         {
             "title": "Code of Honor",
             "season": "1",
             "episode_number": "3",
-            "ep_id": "tv/star-trek-next-generation/0103.mkv",
+            "ep_id": "tv/star-trek-next-generation/0103.mp4",
             "description": "Stardate: 41235.25. Tasha Yar must fight for her life and a vaccine to save a race of people when she is kidnapped and forced to battle with her abductor's wife.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/iArvevcAuymdhe2WlcmmaQ2XALD.jpg"
         },
@@ -32,7 +24,7 @@
             "title": "The Last Outpost",
             "season": "1",
             "episode_number": "4",
-            "ep_id": "tv/star-trek-next-generation/0104.mkv",
+            "ep_id": "tv/star-trek-next-generation/0104.mp4",
             "description": "Stardate: 41386.4. A powerful entity disables the Enterprise and a Ferengi ship. Their only means of escape is if they can correctly answer the riddles he asks.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/5xh0aAaEhxyBXDVo7bxMy0qZC3W.jpg"
         },
@@ -40,7 +32,7 @@
             "title": "Where No One Has Gone Before",
             "season": "1",
             "episode_number": "5",
-            "ep_id": "tv/star-trek-next-generation/0105.mkv",
+            "ep_id": "tv/star-trek-next-generation/0105.mp4",
             "description": "Stardate: 41263.1. The Enterprise is flung across space into a distant galaxy billions of light years away when a propulsion engineer and his mysterious companion, attempt to re-design the ship's engine systems.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/xjxMagQIXYiYkrSaI5T6fkO6yo5.jpg"
         },
@@ -48,7 +40,7 @@
             "title": "Lonely Among Us",
             "season": "1",
             "episode_number": "6",
-            "ep_id": "tv/star-trek-next-generation/0106.mkv",
+            "ep_id": "tv/star-trek-next-generation/0106.mp4",
             "description": "Stardate: 41249.3. Picard's mind is taken over by an energy field that the Enterprise passes through.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/gs5JpbqZOgmhsruKTCeRS5MBdDx.jpg"
         },
@@ -56,7 +48,7 @@
             "title": "Justice",
             "season": "1",
             "episode_number": "7",
-            "ep_id": "tv/star-trek-next-generation/0107.mkv",
+            "ep_id": "tv/star-trek-next-generation/0107.mp4",
             "description": "Stardate: 41255.6. Picard is forced to choose between friendship and the Prime Directive when Wesley Crusher is sentenced to death for accidentally breaking the law on Rubicon III.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/trvcmdI2kbwnKxi6uYcjXCUfKMh.jpg"
         },
@@ -64,7 +56,7 @@
             "title": "The Battle",
             "season": "1",
             "episode_number": "8",
-            "ep_id": "tv/star-trek-next-generation/0108.mkv",
+            "ep_id": "tv/star-trek-next-generation/0108.mp4",
             "description": "Stardate: 41723.9. The Ferengi hand over an old ship which Picard once captained, the U.S.S. Stargazer. The Ferengi have installed a mind altering device that alters Picard's mind to make him think that he is reliving a past battle, and the target is the Enterprise.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/8l6tDcrJzHh4mUcDPxAt4PFiUyi.jpg"
         },
@@ -72,7 +64,7 @@
             "title": "Hide and Q",
             "season": "1",
             "episode_number": "9",
-            "ep_id": "tv/star-trek-next-generation/0109.mkv",
+            "ep_id": "tv/star-trek-next-generation/0109.mp4",
             "description": "Stardate: 41590.5. Q places the senior crew of the Enterprise in a war game that pits them against a boar-faced, Napoleonic enemy.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/5jM7aB9t8TdSrOkDhf2sD1QgZ2v.jpg"
         },
@@ -80,7 +72,7 @@
             "title": "Haven",
             "season": "1",
             "episode_number": "10",
-            "ep_id": "tv/star-trek-next-generation/0110.mkv",
+            "ep_id": "tv/star-trek-next-generation/0110.mp4",
             "description": "Stardate: 41294.5. The mother of Deanna Troi, Lwaxana,  pays a surprise visit to the Enterprise and announces the prearranged marriage of Deanna to the son of her mother's late husband's best friend.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/y9IwQKZFVi5uRrZcYLiZH0yqyxj.jpg"
         },
@@ -88,7 +80,7 @@
             "title": "The Big Goodbye",
             "season": "1",
             "episode_number": "11",
-            "ep_id": "tv/star-trek-next-generation/0111.mkv",
+            "ep_id": "tv/star-trek-next-generation/0111.mp4",
             "description": "Stardate: 41997.7. Picard, Dr. Crusher and Data are placed in great danger when the holodeck malfunctions while they are running a Dixon Hill program, which pits them against 1940's mobsters.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/qpsg0V1vy7eUgAbqnn6L8rMpMMp.jpg"
         },
@@ -96,7 +88,7 @@
             "title": "Datalore",
             "season": "1",
             "episode_number": "12",
-            "ep_id": "tv/star-trek-next-generation/0112.mkv",
+            "ep_id": "tv/star-trek-next-generation/0112.mp4",
             "description": "Stardate: 41242.4.  While exploring his homeworld, the crew of the Enterprise find android parts that are identical to Data's. When assembled, an 'evil' twin of Data named Lore is revived.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/rCTtAQaHRMPDFNft1UgiXJHPNeo.jpg"
         },
@@ -104,7 +96,7 @@
             "title": "Angel One",
             "season": "1",
             "episode_number": "13",
-            "ep_id": "tv/star-trek-next-generation/0113.mkv",
+            "ep_id": "tv/star-trek-next-generation/0113.mp4",
             "description": "Stardate: 41636.9. The Enterprise discovers the male crew of a crashed Federation freighter are hiding as fugitives on the planet Angel One, which is dominated and ruled by women.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/jvYDpyI9TEm8ok6Vn5z4x3srG7Y.jpg"
         },
@@ -112,7 +104,7 @@
             "title": "11001001",
             "season": "1",
             "episode_number": "14",
-            "ep_id": "tv/star-trek-next-generation/0114.mkv",
+            "ep_id": "tv/star-trek-next-generation/0114.mp4",
             "description": "Stardate: 41365.9. While undergoing repairs, the Bynar Engineers steal the Enterprise to save their planet from destruction.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/hEKcK2GCdHqXLw9OQNi1mld7bHJ.jpg"
         },
@@ -120,7 +112,7 @@
             "title": "Too Short a Season",
             "season": "1",
             "episode_number": "15",
-            "ep_id": "tv/star-trek-next-generation/0115.mkv",
+            "ep_id": "tv/star-trek-next-generation/0115.mp4",
             "description": "Stardate: 41309.5. The aging and terminally ill Starfleet Admiral Mark Jameson, who is negotiating the release of hostages, suddenly begins growing younger through an unexplained phenomenon.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/95d2Zh8xzzJTaYlvGcagJP6Ke74.jpg"
         },
@@ -128,7 +120,7 @@
             "title": "When the Bough Breaks",
             "season": "1",
             "episode_number": "16",
-            "ep_id": "tv/star-trek-next-generation/0116.mkv",
+            "ep_id": "tv/star-trek-next-generation/0116.mp4",
             "description": "Stardate: 41509.1. The children of the Enterprise, including Wesley Crusher, are abducted by a race of sterile people who are unable to have children of their own.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/q8rkEAvnu3e9M5jbrdcIGnDDrMt.jpg"
         },
@@ -136,7 +128,7 @@
             "title": "Home Soil",
             "season": "1",
             "episode_number": "17",
-            "ep_id": "tv/star-trek-next-generation/0117.mkv",
+            "ep_id": "tv/star-trek-next-generation/0117.mp4",
             "description": "Stardate: 41463.9. The members of an away team investigating the death of an engineer encounter vengeful microscopic life forms.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/vFdoBdTjLZ7HStOuf3f0VmwX8Jx.jpg"
         },
@@ -144,7 +136,7 @@
             "title": "Coming of Age",
             "season": "1",
             "episode_number": "18",
-            "ep_id": "tv/star-trek-next-generation/0118.mkv",
+            "ep_id": "tv/star-trek-next-generation/0118.mp4",
             "description": "Stardate: 41416.2. While Wesley takes the entrance exam to Starfleet Academy, the Enterprise is investigated by the Inspector General's office and Picard's competency is questioned.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/5KWy4qmCRiw1STSYquMmgUxmEAu.jpg"
         },
@@ -152,7 +144,7 @@
             "title": "Heart of Glory",
             "season": "1",
             "episode_number": "19",
-            "ep_id": "tv/star-trek-next-generation/0119.mkv",
+            "ep_id": "tv/star-trek-next-generation/0119.mp4",
             "description": "Stardate: 41503.7. Two Klingons, rescued by the Enterprise, try to take over the ship.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/nFsh5KFS5Wu53iwrrmN39D6sefm.jpg"
         },
@@ -160,7 +152,7 @@
             "title": "The Arsenal of Freedom",
             "season": "1",
             "episode_number": "20",
-            "ep_id": "tv/star-trek-next-generation/0120.mkv",
+            "ep_id": "tv/star-trek-next-generation/0120.mp4",
             "description": "Stardate: 41798.2. The crew encounters bizarre phenomena while searching for the missing U.S.S. Drake.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/7jVabDT4WdbuH7kYfHZmY4sUBcy.jpg"
         },
@@ -168,7 +160,7 @@
             "title": "Symbiosis",
             "season": "1",
             "episode_number": "21",
-            "ep_id": "tv/star-trek-next-generation/0121.mkv",
+            "ep_id": "tv/star-trek-next-generation/0121.mp4",
             "description": "Stardate: Unknown. Picard attempts to break an ancient co-dependency between two species on one planet without violating the Prime Directive.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/5z4RbWeiCPZ4KBza5pp0Yet4WRm.jpg"
         },
@@ -176,7 +168,7 @@
             "title": "Skin of Evil",
             "season": "1",
             "episode_number": "22",
-            "ep_id": "tv/star-trek-next-generation/0122.mkv",
+            "ep_id": "tv/star-trek-next-generation/0122.mp4",
             "description": "Stardate: 41601.3. When Troi's shuttle crashes on an alien planet, a new being is discovered: an entity that thrives on the suffering of others.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/lUGIGfmU81NQsgHdC64S0RkzZar.jpg"
         },
@@ -184,7 +176,7 @@
             "title": "We'll Always Have Paris",
             "season": "1",
             "episode_number": "23",
-            "ep_id": "tv/star-trek-next-generation/0123.mkv",
+            "ep_id": "tv/star-trek-next-generation/0123.mp4",
             "description": "Stardate: 41697.9. Picard meets an old flame, whose husband has created a haywire dimensional experiment.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/u2Em614jAh1L9lwG480KmK3zDAz.jpg"
         },
@@ -192,7 +184,7 @@
             "title": "Conspiracy",
             "season": "1",
             "episode_number": "24",
-            "ep_id": "tv/star-trek-next-generation/0124.mkv",
+            "ep_id": "tv/star-trek-next-generation/0124.mp4",
             "description": "Stardate: 41775.5. The strange behavior of high-ranking officers leads Picard to uncover a twisted alien conspiracy within Starfleet.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/gSN6vCu6MfcLvGyAsn62GqM7St4.jpg"
         },
@@ -200,7 +192,7 @@
             "title": "The Neutral Zone",
             "season": "1",
             "episode_number": "25",
-            "ep_id": "tv/star-trek-next-generation/0125.mkv",
+            "ep_id": "tv/star-trek-next-generation/0125.mp4",
             "description": "Stardate: 41986.0. A derelict satellite is found with cryonically frozen humans aboard as the USS Enterprise is sent to investigate the destruction of outposts near Romulan space.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/xubo0bohwfjAVQJtmLyvjcBoIjV.jpg"
         },
@@ -384,7 +376,7 @@
             "title": "Evolution",
             "season": "3",
             "episode_number": "1",
-            "ep_id": "tv/star-trek-next-generation/0301.mkv",
+            "ep_id": "tv/star-trek-next-generation/0301.mp4",
             "description": "Stardate: 43125.8. A system-wide computer malfunction places the crew of the U.S.S. Enterprise in grave danger while they are escorting a scientist to a star in the process of exploding.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/A11EFKgifRteVHS4ejLiedDGJbe.jpg"
         },
@@ -392,7 +384,7 @@
             "title": "The Ensigns of Command",
             "season": "3",
             "episode_number": "2",
-            "ep_id": "tv/star-trek-next-generation/0302.mkv",
+            "ep_id": "tv/star-trek-next-generation/0302.mp4",
             "description": "Stardate: 43133.3. A human colony is forced to evacuate a planet when the original inhabitants return and threaten the colonists with annihilation if they do not leave within four days.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/rnqUppIYQ69b96Q5NNS3XFHeyh9.jpg"
         },
@@ -400,7 +392,7 @@
             "title": "The Survivors",
             "season": "3",
             "episode_number": "3",
-            "ep_id": "tv/star-trek-next-generation/0303.mkv",
+            "ep_id": "tv/star-trek-next-generation/0303.mp4",
             "description": "Stardate: 43152.4. The Enterprise discovers a planet that has had all life eradicated, except for two mysterious residents and their home, which has been left in perfect condition.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/69NQq8GDmv4hWPHLn4hkUyt9xAH.jpg"
         },
@@ -408,7 +400,7 @@
             "title": "Who Watches the Watchers",
             "season": "3",
             "episode_number": "4",
-            "ep_id": "tv/star-trek-next-generation/0304.mkv",
+            "ep_id": "tv/star-trek-next-generation/0304.mp4",
             "description": "Stardate: 43173.5. An away team inadvertently breaks the Prime Directive and reveal themselves to a primitive culture on Mintaka III, causing the inhabitants believe that Captain Picard is a God.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/1kyhDFxlzu9bV91d0OA6Rzwg8ld.jpg"
         },
@@ -416,7 +408,7 @@
             "title": "The Bonding",
             "season": "3",
             "episode_number": "5",
-            "ep_id": "tv/star-trek-next-generation/0305.mkv",
+            "ep_id": "tv/star-trek-next-generation/0305.mp4",
             "description": "Worf and Wesley must help a 12 year old boy cope with the death of his mother; an archaeologist killed during an away mission to a deserted planet.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/wpzXuTkkRTRaEy41WZxb44r77eT.jpg"
         },
@@ -424,7 +416,7 @@
             "title": "Booby Trap",
             "season": "3",
             "episode_number": "6",
-            "ep_id": "tv/star-trek-next-generation/0306.mkv",
+            "ep_id": "tv/star-trek-next-generation/0306.mp4",
             "description": "Stardate: 43205.6. While investigating an ancient ship left adrift in space, the Enterprise accidentally trips the ancient booby trap that disabled the old vessel over 1000 years ago.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/1HCseDMup6JfjOAEOEuFVxQYl8f.jpg"
         },
@@ -432,7 +424,7 @@
             "title": "The Enemy",
             "season": "3",
             "episode_number": "7",
-            "ep_id": "tv/star-trek-next-generation/0307.mkv",
+            "ep_id": "tv/star-trek-next-generation/0307.mp4",
             "description": "Stardate:43349.2. A blind Geordie is trapped on a hazardous planet with a paranoid and severely injured Romulan. In orbit, a Romulan Warbird is preventing the Enterprise from attempting a rescue mission.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/xMHNrM5kWpcXMjdRkdSM7GqccKh.jpg"
         },
@@ -440,7 +432,7 @@
             "title": "The Price",
             "season": "3",
             "episode_number": "8",
-            "ep_id": "tv/star-trek-next-generation/0308.mkv",
+            "ep_id": "tv/star-trek-next-generation/0308.mp4",
             "description": "Stardate: 43385.6. The Enterprise hosts the negotiations for the rights to a newly discovered, stable wormhole to the Delta Quadrant. One of the negotiators, Devinoni Ral, becomes attracted to Deanna Troi, but he holds a dubious secret.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/39XGqwNYnRTXfVH4sOHkslaj4P0.jpg"
         },
@@ -448,7 +440,7 @@
             "title": "The Vengeance Factor",
             "season": "3",
             "episode_number": "9",
-            "ep_id": "tv/star-trek-next-generation/0309.mkv",
+            "ep_id": "tv/star-trek-next-generation/0309.mp4",
             "description": "Stardate: 43421.9. The Enterprise crew tries to mend the relationship between a race known as the Acamarians and a faction known as the Gatherers.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/sUxTRNgsZuxfrXtAVhLblcQSyoo.jpg"
         },
@@ -456,7 +448,7 @@
             "title": "The Defector",
             "season": "3",
             "episode_number": "10",
-            "ep_id": "tv/star-trek-next-generation/0310.mkv",
+            "ep_id": "tv/star-trek-next-generation/0310.mp4",
             "description": "Stardate: 43462.5. A defecting Romulan warns the Federation about an impending attack by the Romulans, who are secretly establishing bases within the Neutral Zone.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/dhVqwIoQpeMxZEgMir2nOdDOerq.jpg"
         },
@@ -464,7 +456,7 @@
             "title": "The Hunted",
             "season": "3",
             "episode_number": "11",
-            "ep_id": "tv/star-trek-next-generation/0311.mkv",
+            "ep_id": "tv/star-trek-next-generation/0311.mp4",
             "description": "Stardate: 43489.2. A potentially new member of the Federation enlists the help of the Enterprise to track down a wanted criminal who has a reputation for his excessive violence. However, the fugitive's actions may not be of his own will.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/ady9Vbwbu5GyxABGbqHTbP8t6l1.jpg"
         },
@@ -472,7 +464,7 @@
             "title": "The High Ground",
             "season": "3",
             "episode_number": "12",
-            "ep_id": "tv/star-trek-next-generation/0312.mkv",
+            "ep_id": "tv/star-trek-next-generation/0312.mp4",
             "description": "Stardate: 43510.7. Dr. Crusher is abducted by a group of terrorists while delivering crucial medical supplies to a planet ravaged by civil war.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/yjWeK36ehANV2NYIcnA3sgawhun.jpg"
         },
@@ -480,7 +472,7 @@
             "title": "D\u00e9j\u00e0 Q",
             "season": "3",
             "episode_number": "13",
-            "ep_id": "tv/star-trek-next-generation/0313.mkv",
+            "ep_id": "tv/star-trek-next-generation/0313.mp4",
             "description": "Stardate: 43539.1. A Calamarian starts attacking the Enterprise while seeking revenge on a powerless Q.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/lVhkvjaFyicnMdSBoGjPf0sNzIj.jpg"
         },
@@ -488,7 +480,7 @@
             "title": "A Matter of Perspective",
             "season": "3",
             "episode_number": "14",
-            "ep_id": "tv/star-trek-next-generation/0314.mkv",
+            "ep_id": "tv/star-trek-next-generation/0314.mp4",
             "description": "Stardate: 43610.4. Riker is accused of murder when a scientist is killed in an explosion. Picard must recreate the recent events in the holodeck to prove his commander's innocence.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/kDkZ9OhpFNUMHqSHbrfzF5slzPc.jpg"
         },
@@ -496,7 +488,7 @@
             "title": "Yesterday's Enterprise",
             "season": "3",
             "episode_number": "15",
-            "ep_id": "tv/star-trek-next-generation/0315.mkv",
+            "ep_id": "tv/star-trek-next-generation/0315.mp4",
             "description": "Stardate: 43625.2. A rift in the space/time continuum brings the U.S.S. Enterprise - C forward into the 24th Century, and alters the timeline. In this future, the Federation is at war with the Klingons, Tasha Yar is on the bridge, Worf did not join the Federation, and only Guinan's unique perception of reality may restore the timeline.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/v7e4iJ6oCzIcyReUpO4fZOLuI3F.jpg"
         },
@@ -504,7 +496,7 @@
             "title": "The Offspring",
             "season": "3",
             "episode_number": "16",
-            "ep_id": "tv/star-trek-next-generation/0316.mkv",
+            "ep_id": "tv/star-trek-next-generation/0316.mp4",
             "description": "Stardate: 43657.0. Data becomes a father when he creates a Soong-type android in the form of a daughter named Lal. Issues are complicated when Lal starts showing signs of a more evolved consciousness, including the ability to feel emotions, which attracts the attention of Starfleet scientists who want to take her away from Data and examine her advanced systems.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/eCFXkP3KkoazNGyRxc58X3ZnmP6.jpg"
         },
@@ -512,7 +504,7 @@
             "title": "Sins of the Father",
             "season": "3",
             "episode_number": "17",
-            "ep_id": "tv/star-trek-next-generation/0317.mkv",
+            "ep_id": "tv/star-trek-next-generation/0317.mp4",
             "description": "Stardate: 43685.2. Worf is reunited with his long-lost brother when their father is charged with treason for helping the Romulans. Together they make an appeal to the Klingon High Council to challenge the charges, and have them revoked.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/sguEYhepkqAwrqBU3RZNEg2mVMl.jpg"
         },
@@ -520,7 +512,7 @@
             "title": "Allegiance",
             "season": "3",
             "episode_number": "18",
-            "ep_id": "tv/star-trek-next-generation/0318.mkv",
+            "ep_id": "tv/star-trek-next-generation/0318.mp4",
             "description": "Stardate: 43714.1. Picard is secretly abducted and switched with an alien double. The crews' suspicions are raised when he starts exhibiting unusual behaviour, and is relieved of command.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/rPgQupEFENqMp1T4lsUdrVf8sZm.jpg"
         },
@@ -528,7 +520,7 @@
             "title": "Captain's Holiday",
             "season": "3",
             "episode_number": "19",
-            "ep_id": "tv/star-trek-next-generation/0319.mkv",
+            "ep_id": "tv/star-trek-next-generation/0319.mp4",
             "description": "Stardate: 43745.2. While on vacation on Risa, Captain Picard encounters two Vorgons from the 27th Century who claim they are searching for a powerful weapon hidden somewhere on the planet.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/u7yth2Ykam7bbgylLdmjolJEfPE.jpg"
         },
@@ -536,7 +528,7 @@
             "title": "Tin Man",
             "season": "3",
             "episode_number": "20",
-            "ep_id": "tv/star-trek-next-generation/0320.mkv",
+            "ep_id": "tv/star-trek-next-generation/0320.mp4",
             "description": "Stardate: 43779.3. The Enterprise encounters a 'living' ship in the Neutral Zone, and risks breaking the Romulan Federation alliance in order to bring it into contact with a Betazoid emissary.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/dt1GaGhKvuxONrVo63bWPSAJxZB.jpg"
         },
@@ -544,7 +536,7 @@
             "title": "Hollow Pursuits",
             "season": "3",
             "episode_number": "21",
-            "ep_id": "tv/star-trek-next-generation/0321.mkv",
+            "ep_id": "tv/star-trek-next-generation/0321.mp4",
             "description": "Stardate: 43807.4. A nervous and insecure officer, Lt. Reginald Barclay, places the Enterprise in great danger when he neglects his duties in Engineering, and instead spends his time acting out his fantasies on the holodeck.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/7xmOy0WoU1j9bXGvfyMLEmRRCCi.jpg"
         },
@@ -552,7 +544,7 @@
             "title": "The Most Toys",
             "season": "3",
             "episode_number": "22",
-            "ep_id": "tv/star-trek-next-generation/0322.mkv",
+            "ep_id": "tv/star-trek-next-generation/0322.mp4",
             "description": "Stardate: 43872.2. The crew are shattered by the apparent death of Data in a shuttle explosion, and are prevented from carrying out a detailed investigation when Starfleet gives them orders for a new mission elsewhere. However, the crew don't realize that he was actually abducted and placed on display as part of a collection of rare and valuable items held by a disreputable character.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/5UMsRJMxzep7ixDsxdWqRPmZ25a.jpg"
         },
@@ -560,7 +552,7 @@
             "title": "Sarek",
             "season": "3",
             "episode_number": "23",
-            "ep_id": "tv/star-trek-next-generation/0323.mkv",
+            "ep_id": "tv/star-trek-next-generation/0323.mp4",
             "description": "Stardate: 43917.4. Spock's Vulcan father, Sarek, boards the Enterprise to negotiate political relations with the Legaran. However, Sarek has contract Bendii syndrome, which causes a Vulcan to gradually lose control, and become overpowered with emotions.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/u2kqYrx1S4OwayDbM7ZGnY7OQiV.jpg"
         },
@@ -568,7 +560,7 @@
             "title": "M\u00e9nage \u00e0 Troi",
             "season": "3",
             "episode_number": "24",
-            "ep_id": "tv/star-trek-next-generation/0324.mkv",
+            "ep_id": "tv/star-trek-next-generation/0324.mp4",
             "description": "Stardate: 43930.7. Riker and Deanna, both on shoreleave, are unexpectedly joined by Deanna's mother, Lwaxana, on Betazed. Shortly, all three are kidnapped by the Ferengi who want to study Lwaxana's telepathic abilities.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/zUn96lmkSsNBSZsAiQAcZROZttj.jpg"
         },
@@ -576,7 +568,7 @@
             "title": "Transfigurations",
             "season": "3",
             "episode_number": "25",
-            "ep_id": "tv/star-trek-next-generation/0325.mkv",
+            "ep_id": "tv/star-trek-next-generation/0325.mp4",
             "description": "Stardate: 43957.2. Dr. Crusher becomes attracted to an injured alien with mysterious powers, who is being tracked down by his government like a wanted criminal.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/q9MBiryuttIxZepRPJBkVoaRVCq.jpg"
         },
@@ -584,7 +576,7 @@
             "title": "The Best of Both Worlds (1)",
             "season": "3",
             "episode_number": "26",
-            "ep_id": "tv/star-trek-next-generation/0326.mkv",
+            "ep_id": "tv/star-trek-next-generation/0326.mp4",
             "description": "Stardate: 43989.1  An Starfleet expert on the Borg, Lt. Cmdr. Shelby, is assigned to the Enterprise to investigate the disappearance of a Federation colony. Picard is abducted by the Borg and assimilated into the Collective, which forces Riker to attempt a rescue mission.",
             "thumbnail": "https://image.tmdb.org/t/p/w500/n2rpDKMHU3wZTNFawrsANW5JYEs.jpg"
         },
