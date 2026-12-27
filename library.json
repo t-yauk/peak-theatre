@@ -2069,12 +2069,12 @@
             "previewImage": "https://m.media-amazon.com/images/M/MV5BMzVkMDk5NjctOTFmNy00NzRjLWJjN2UtNzBiYmEzOTllOTE3XkEyXkFqcGc@._V1_.jpg",
             "description": "Merlin the magician helps Arthur Pendragon unite the Britons around the Round Table of Camelot, even as dark forces conspire to tear it apart.",
             "featured": "false",
-            "theatre_optimized": "false",
+            "theatre_optimized": "true",
             "genre": [
                 "Fantasy",
                 "Adventure"
             ],
-            "id": "excalibur.mp4",
+            "id": "excalibur.mkv",
             "endTime": "194"
         },
         {
