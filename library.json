@@ -1651,6 +1651,22 @@
             "endTime": "362"
         },
         {
+            "title": "Digger",
+            "director": "Alejandro G. Iñárritu",
+            "year": "2026",
+            "duration": "2h 8m",
+            "image_url": "https://m.media-amazon.com/images/M/MV5BOWNiMjI1MzItMDkwNy00YzNjLWIwYjUtZTM5ZGIyYTVkZDhiXkEyXkFqcGc@._V1_.jpg",
+            "previewImage": "https://m.media-amazon.com/images/M/MV5BMjhkZDQ1ZTAtNzBiOS00YTc3LWE4YTEtYTYwZTZlMmY0MDNjXkEyXkFqcGc@._V1_.jpg",
+            "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+            "featured": "false",
+            "theatre_optimized": "true",
+            "genre": [
+                "Comedy"
+            ],
+            "id": "digger.mkv",
+            "endTime": "484"
+        },
+        {
             "title": "Disclosure Day",
             "director": "Steven Spielberg",
             "year": "2026",
