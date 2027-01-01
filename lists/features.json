@@ -1,6 +1,9 @@
 {
     "movies": [
         {
+            "name": "Digger"
+        },
+        {
             "name": "The Odyssey"
         },
         {
@@ -11,9 +14,6 @@
         },
         {
             "name": "Resident Evil"
-        },
-        {
-            "name": "Primetime"
         }
     ]
 }
